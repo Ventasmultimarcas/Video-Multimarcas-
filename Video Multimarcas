@@ -1,0 +1,9 @@
+video_multimarcas_app/
+├── app.py
+├── generate_video.py
+├── requirements.txt
+├── static/
+│   └── uploads/        ← Coloca aquí tus imágenes y música
+├── templates/
+│   └── index.html
+└── README.md
